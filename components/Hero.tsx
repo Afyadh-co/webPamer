@@ -21,12 +21,12 @@ export default function Hero() {
             <h1 className="text-5xl sm:text-6xl md:text-8xl font-bold text-white tracking-tight mb-8 leading-tight">
               <span className="block">
                 <span className="bg-gradient-to-r from-white via-white to-gray-300 bg-clip-text text-transparent">
-                  Crafting
+                  afyadh-co
                 </span>
               </span>
               <span className="block mt-2">
-                <span className="bg-gradient-to-r from-blue-400 via-cyan-300 to-blue-500 bg-clip-text text-transparent animate-pulse">
-                  Digital Art
+                <span className="text-4xl sm:text-5xl md:text-7xl bg-gradient-to-r from-blue-400 via-cyan-300 to-blue-500 bg-clip-text text-transparent animate-pulse">
+                 Crafting Digital Art
                 </span>
               </span>
             </h1>
